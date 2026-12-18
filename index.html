@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fatema Rohawala • Mumbai designer</title>
+<style>
+/* Page and navigation */
+* { box-sizing: border-box; }
+body { margin: 0; background: #FCFAEF; color: #203CC9; font: bold 18px Arial, sans-serif; }
+header, main { width: 89%; max-width: 1400px; margin: auto; }
+header, nav, .title { display: flex; justify-content: space-between; align-items: center; }
+header { padding: 26px 0; }
+nav { gap: 3.6vw; }
+a { color: inherit; text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.logo { font-size: 28px; letter-spacing: -1.5px; }
+.logo span { color: #F47CA6; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, h4 { margin: 0; letter-spacing: -.05em; line-height: 1.1; }
+
+/* Introduction */
+.hero { text-align: center; padding: 3vw 0 7vw; }
+.wordmark { width: min(78%, 862px); margin: auto; }
+h1 { font-size: clamp(22px, 3.55vw, 58px); margin-top: 2vw; }
+em { font-style: normal; background: linear-gradient(transparent 80%, #FFB9D2 80%); }
+
+/* Selected work */
+.title { border-top: 1.5px solid; padding: 20px 0 22px; }
+h2 { font-size: clamp(32px, 4vw, 68px); }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4vw 3vw; align-items: start; }
+.cover img { width: 100%; }
+.c3 { background: #FFDA44; padding: 9% 6%; }
+.card h3 { margin: 12px 0 6px; font-size: clamp(23px, 2.6vw, 42px); }
+.c2 + h3 { font-style: italic; }
+small, p { font-weight: normal; }
+small { font-size: clamp(14px, 1.45vw, 21px); }
+
+/* About and project descriptions */
+#about { width: 84%; max-width: 950px; margin: 9vw auto; }
+p { font-size: clamp(18px, 2.3vw, 26px); line-height: 1.48; letter-spacing: -.025em; }
+article { width: 89%; max-width: 920px; margin: auto; padding: 48px 0 80px; border-top: 1.5px solid; }
+article h2 { font-size: clamp(38px, 5vw, 65px); margin: 65px 0 16px; }
+article h3 { font-size: clamp(30px, 4.2vw, 54px); margin: 42px 0 25px; }
+article h4 { font-size: clamp(26px, 3.2vw, 40px); margin: 25px 0 20px; }
+article img { margin: 30px auto; }
+#sanive img { width: min(100%, 700px); }
+#alarm .pics { display: flex; align-items: flex-start; gap: 4%; }
+#alarm img { width: 48%; }
+#watergate img { width: min(100%, 520px); }
+footer { text-align: center; background: #203CC9; color: #FCFAEF; padding: 75px 15px; }
+footer a { display: block; margin-top: 28px; text-decoration: underline; }
+
+/* Phone */
+@media (max-width: 680px) {
+  body { font-size: 16px; }
+  .logo { font-size: 22px; }
+  nav { gap: 3vw; font-size: 14px; }
+  .hero { padding: 30px 0 54px; }
+  .wordmark, #about, article { width: 100%; }
+  h1 { margin-top: 24px; font-size: 6vw; }
+  .grid { grid-template-columns: 1fr; gap: 36px; }
+  #about { margin: 64px auto; }
+  article { padding: 34px 0 54px; }
+  article h2 { margin-top: 36px; }
+  #alarm .pics { display: block; }
+  #alarm img { width: 100%; }
+  footer { padding: 54px 12px; }
+}
+#alarm .read-book { display:inline-flex; align-items:center; gap:12px; color:#FCFAEF; background:#203CC9; padding:15px 23px; border-radius:32px; font:bold 18px Arial,sans-serif; }
+#alarm .read-book:hover, #alarm .read-book:focus-visible { background:#FFB5CD; color:#203CC9; text-decoration:none; }
+</style>
+</head>
+<body id="top">
+<header>
+<a href="#top" class="logo">fatema<span><svg width=".8em" height=".8em" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 0L12 6L17 3L14 8L20 10L14 12L17 17L12 14L10 20L8 14L3 17L6 12L0 10L6 8L3 3L8 6Z"/></svg></span></a>
+<nav>
+<a href="#work">Work</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="home">
+<section class="hero">
+<img class="wordmark" src="images/name.webp" alt="Fatema">
+<h1>Hi, I’m Fatema Rohawala!<br>I play with type, take photos and<br>design for print &amp; web in <em>Mumbai.</em></h1>
+</section>
+
+<section id="work">
+<div class="title">
+<h2>Selected work</h2>
+<b>2026 ↓</b>
+</div>
+<div class="grid">
+<a class="card" href="#sanive">
+<div class="cover c0">
+<img src="images/sanive.webp" alt="White Sanive logo on orange">
+</div>
+<h3>Sanive <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></h3>
+<small>Web design</small></a>
+<a class="card" href="#wobble">
+<div class="cover c1">
+<img src="images/wobble.webp" alt="Hand-drawn Wobble alphabet">
+</div>
+<h3>Wobble <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></h3>
+<small>Typography &amp; Interactive Print Design</small></a>
+<a class="card" href="#alarm">
+<div class="cover c2">
+<img src="images/7am.webp" alt="Aisha sitting beneath the numbers 7:00">
+</div>
+<h3>7:00 — A Day That Never Begins <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></h3>
+<small>Graphic novel</small></a>
+<a class="card" href="#watergate">
+<div class="cover c3">
+<img src="images/w2.jpg" alt="Five men entering Democratic Party headquarters">
+</div>
+<h3>The Watergate Files <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></h3>
+<small>Editorial webcomic</small></a>
+</div>
+</section>
+<section id="about">
+<h2>About me</h2>
+<p>I’m Fatema, a second-year Communication Design student at ISDI, ATLAS SkillTech University in Mumbai. I like the small decisions that change how a story reads. How round can a W get? How many panels does it take to make a minute feel endless?</p>
+<p>I work across typography, photography, illustration and web design. My usual tools are Illustrator, Photoshop, InDesign, Figma, HTML and CSS.</p>
+</section>
+<article id="sanive">
+<a href="#work">← All work</a>
+<h2>Sanive</h2>
+<b>Web design / 2026</b>
+<h3>How do you show two sides of a top without making it look like two products?</h3>
+<p>I designed a storefront around the idea of Ulta Sidha. I paired arched photographs in the opening and put the collection directly underneath.</p>
+<div class="pics">
+<img src="images/sanive-site.webp" alt="Sanive storefront showing five reversible tops and the two sides of Cocoa Dot">
+</div>
+<h4>What I learned</h4>
+<p>On a phone, seeing both sides together mattered more than keeping the desktop grid.</p>
+<a href="#wobble">Next project <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+</article>
+<article id="wobble">
+<a href="#work">← All work</a>
+<h2>Wobble</h2>
+<b>Typography &amp; Interactive Print Design / 2026</b>
+<h3>How round can a W get and still look like a W?</h3>
+<p>I drew 100 variations of the letter W. Once I picked a favourite, I carried its curved strokes and rounded ends through the alphabet. I turned the process into 16 double-sided cards that follow a spiral from the first stroke to the final letter.</p>
+<img src="images/wobble.webp" alt="Wobble alphabet in dark green on pink with yellow and magenta shapes">
+<h4>What I learned</h4>
+<p>The curves that worked for a W needed adjusting for letters like B and R. Laying the alphabet out together made it easier to spot where the spaces inside a letter were getting too small.</p>
+<a href="#alarm">Next project <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+</article>
+<article id="alarm">
+<a href="#work">← All work</a>
+<h2>7:00 — A Day That Never Begins</h2>
+<b>Graphic novel / 2026</b>
+<h3>Aisha wakes up at seven. Then she wakes up at seven again.</h3>
+<p>I built a short graphic novel around a single minute. Repeated views of the bedroom and tiny changes in Aisha’s posture carry the story, with very little dialogue.</p>
+<a class="read-book" href="https://flipbooksai.com/viewer?id=2c122bf1-d9de-4b1e-a71d-d2524685249b&amp;src=link" target="_blank" rel="noopener noreferrer" aria-label="Read the full book, 7:00 — A Day That Never Begins (opens in a new tab)">Read the full book <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+<div class="pics">
+<img src="images/image3.png" alt="7:00 — A Day That Never Begins detail 1">
+<img src="images/image10.png" alt="7:00 — A Day That Never Begins detail 2">
+</div>
+<h4>What I learned</h4>
+<p>Holding the framing steady made a change as small as a clock digit feel like an event.</p>
+<a href="#watergate">Next project <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+</article>
+<article id="watergate">
+<a href="#work">← All work</a>
+<h2>The Watergate Files</h2>
+<b>Editorial webcomic / 2026</b>
+<h3>How could a reader follow a political scandal one clue at a time?</h3>
+<p>I worked on turning a historical timeline into a webcomic. Our team used newspaper textures, recurring reporters and short exchanges to connect the evidence.</p>
+<div class="pics">
+<img src="images/w4.jpg" alt="The Watergate Files detail 1">
+<img src="images/w5.jpg" alt="The Watergate Files detail 2">
+<img src="images/w6.jpg" alt="The Watergate Files detail 3">
+</div>
+<h4>What I learned</h4>
+<p>Giving the strip of tape its own panel lets readers notice the clue before they find out why it matters.</p>
+<a href="#sanive">Next project <svg width=".8em" height=".8em" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M4 2H14V12" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+</article>
+</main>
+<footer id="contact">
+<h2>Let’s make something fun!</h2>
+<a href="mailto:fatemarohawala27@gmail.com">fatemarohawala27@gmail.com</a>
+<a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>
